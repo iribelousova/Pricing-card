@@ -132,3 +132,24 @@ button:hover {
 .price, .price-frequency {
   display: inline-block;
 }
+
+@media (max-width:650px) {
+  .card {
+    position: relative; 
+    width: 90%; 
+    height: auto; 
+    margin: 20px auto; 
+    top: unset;
+    right: unset;
+    bottom: unset;
+    left: unset;
+  }
+  
+  .bottom-container-left, .bottom-container-right {
+    /* Optional: Make children stack or resize better */
+    width: 100%;
+    box-sizing: border-box;
+    height: auto; 
+    margin: 20px auto; 
+  }
+}
